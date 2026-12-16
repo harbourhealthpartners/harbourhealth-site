@@ -237,6 +237,14 @@ Some physicians use Heidi, an AI scribe, which listens to the visit and drafts t
 
 Heading: "Patient Resources"
 
+Lead: "Printable handouts, and trusted health information from organizations we rely on."
+
+**Handouts** (PDFs in `docs/`, open in new tab):
+- Home blood pressure log (PDF) — `docs/home-blood-pressure-log.pdf` — "From Hypertension Canada. How to choose a monitor and measure your blood pressure the right way, with a log for a week of morning and evening readings. Print it, or fill it in on a computer, and bring it to your next appointment."
+- Constipation: caring for children over 6 months of age (PDF) — `docs/constipation-in-children.pdf` — "From CHEO (Children's Hospital of Eastern Ontario). Signs of constipation, the Bristol stool chart, and a step-by-step treatment plan. Follow the plan your child's health care provider gives you. The phone numbers in this handout are for Ontario; in New Brunswick, call Tele-Care 811."
+
+**Helpful links** — note: "These links open in a new tab and are maintained by others, not by our clinic."
+
 External resource links (open in new tab):
 - 211 New Brunswick — "Call 2-1-1 for help finding community and social services, such as food, housing, financial help and mental health support. Free, confidential, and available 24 hours a day in over 150 languages." — https://nb.211.ca/
 - Tele-Care 811 — "Call 811 any time, day or night, to speak with a nurse about a health concern." — https://www.gnb.ca/en/topic/health-wellness/access-health-care/tele-care-811.html
@@ -296,19 +304,9 @@ Also: Schedule & Urgencies "Refills" shortened to point here; FAQ "I want a phys
 
 ---
 
-## CAREERS (careers.html)
+## CAREERS (careers.html) — removed
 
-Heading: "Join Our Team". Lead: "We're hiring a full-time Licensed Practical Nurse (LPN) for integrated nursing and clinical support. Apply by December 4, 2026."
-
-Content is the clinic manager's job ad and job description (2026-11-18), posted on the clinic manager's request. **LPN only:** every RN reference is removed; the clinic would consider an RN only if one it already knows fits, and does not advertise for one. Not in the top nav or footer; reached from the hiring banner.
-
-- Summary box at the top: role title; full-time, 40 hours, Monday to Friday, in office; $30 to $35/hour; apply by email to management@harbourhealthpartners.ca by December 4, 2026; jump links to How to apply and the full job description.
-- Job ad sections: About Harbour Health Partners (mission, six values); The role; The person we are looking for; Position overview (shifts scheduled between 7:45 a.m. and 5:00 p.m., so the clinic can move shifts within that range); Experience and education required (Practical Nursing program; NB registration); Essential daily job functions (Independent nursing appointments, Clinical Assistant coverage, Shared clinical and operational responsibilities); How to apply (email, not a job website; subject "2026 LPN Application - Your Name"; resume as PDF, introductory letter in the email body; deadline December 4, 2026, may close early; three professional references at interview; only those interviewed are contacted).
-- Full job description: Position overview; Physical requirements; Professional expectations and accountability; Essential job functions and responsibilities (nursing and independent patient care; patient management and CA support; clinical scheduling, patient flow and team coordination; EMR and clinical documentation; space and supply management; administrative and general housekeeping). Supply vendor names left off ("approved vendors").
-- Full job description is an expandable section (`<details>`), closed by default, to keep the page short. Position overview stays open.
-- Applications go by email only. No on-site application form.
-
-**Hiring banner:** a teal strip above the header on every other page: "We're hiring a full-time Licensed Practical Nurse (LPN). Apply by December 4, 2026. See the job posting." Remove it from every page when the posting closes.
+The LPN job posting (deadline December 4, 2026) was taken down on 2026-12-16 and careers.html deleted. Its content is in git history.
 
 ---
 
@@ -376,3 +374,8 @@ Content is the clinic manager's job ad and job description (2026-11-18), posted 
 ## Change Log — round 8 (2026-11-19, hiring banner removed)
 
 40. **"We're hiring" banner removed** from every page, with its CSS. Nothing on the main site links to careers.html any more; the posting stays live and is shared by direct link: https://harbourhealth.ca/careers.html.
+
+## Change Log — round 9 (2026-12-16, handouts; job posting taken down)
+
+41. **Handouts added to Patient Resources:** Hypertension Canada's home blood pressure log (fillable PDF) and CHEO's constipation handout for children over 6 months. PDFs stored in `docs/`. The CHEO handout lists Ontario phone numbers, so the description points New Brunswick families to Tele-Care 811. The existing links now sit under a "Helpful links" heading.
+42. **LPN job posting taken down.** careers.html deleted, with the expandable-section (`.disclosure`) CSS only it used. https://harbourhealth.ca/careers.html now shows the 404 page.

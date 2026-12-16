@@ -25,7 +25,7 @@ sources on the page. Physician sign-off is required before changing it.
 
 Layout: one HTML file per page at the repo root, shared styles in `css/style.css`
 (colour variables at the top), menu behaviour only in `js/main.js`, images in
-`images/`. Each page carries its own copy of the header and footer, so a change
+`images/`, PDF handouts in `docs/`. Each page carries its own copy of the header and footer, so a change
 to contact details or navigation must be applied to every `*.html` file — grep
 first.
 
@@ -55,19 +55,21 @@ workflow and branch/PR instructions.
 - **No X/Twitter link.** The clinic's account was removed from the site deliberately.
 - **Nursing staff are described as "nurses," not RNs.** RNs and LPNs work to a similar
   scope here; do not reintroduce the RN/LPN distinction.
-  Exception: the job posting (`careers.html`) names the LPN credential on purpose,
-  because the clinic is hiring an LPN specifically. Do not add RN to it.
 - **Local images only.** Use files in `images/`. Do not hotlink Wix-hosted images
   (static.wixstatic.com, filesusr.com); those URLs will stop working.
 
-## Job posting (careers.html)
+## Handouts (docs/)
 
-`careers.html` (the LPN posting, deadline December 4, 2026) is live but
-deliberately **unlinked** from the rest of the site: no banner, nav item, or
-footer link points to it. The clinic shares the direct URL,
-https://harbourhealth.ca/careers.html. Do not add links to it from other pages
-unless asked. The hiring banner was removed on 2026-11-19. When the posting
-closes, update or retire `careers.html`.
+Printable PDF handouts live in `docs/` and are listed under "Handouts" on
+Patient Resources. Name the source organization in the description. A fillable
+PDF is fine: the patient fills it in on their own device or on paper and brings
+it in, so nothing is collected by the site.
+
+## Job postings
+
+The LPN posting (`careers.html`) was taken down on 2026-12-16 after its
+December 4 deadline; its old URL now shows the 404 page. Its content is in git
+history if a future posting needs a starting point.
 
 ## Key links (keep current)
 
