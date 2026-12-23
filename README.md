@@ -97,7 +97,7 @@ folder.
 - **No patient data is ever collected on this site.** No intake forms, no contact
   forms, no symptom or health-history fields. New Brunswick's PHIPAA applies the
   moment health information is collected. Booking goes out to the Accession
-  portal; new-patient registration goes to NB Health Link.
+  portal. NB Health Link registration ended November 24, 2026; see `CLAUDE.md`.
 - **No COVID-19 content.** It was removed deliberately.
 - **Local images only** (`images/`). Never hotlink Wix-hosted files
   (static.wixstatic.com, filesusr.com) — those URLs will stop working.

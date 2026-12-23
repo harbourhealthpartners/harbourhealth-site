@@ -42,7 +42,8 @@ workflow and branch/PR instructions.
   or any field that collects symptoms, health history, or personal health
   information. New Brunswick's health privacy law (PHIPAA) applies the moment
   health information is collected. For booking, link out to the Accession portal.
-  For finding a doctor, link to NB Health Link. Never build an on-site form that
+  For finding a doctor, point to Medicare (NB Health Link registration ended
+  November 24, 2026). Never build an on-site form that
   captures health details.
   One approved exception: the clinician sideline page (see "Concussion pages"),
   which asks about signs and symptoms but collects, stores and sends nothing.
@@ -97,7 +98,8 @@ history if a future posting needs a starting point.
 ## Key links (keep current)
 
 - Online booking: https://nb001.myaccession.com/booking/
-- Find a family doctor (NB Health Link): https://nbhealthlink.ca/pages/registration/
+- Family doctor news (NB Health Link): https://nbhealthlink.ca/pages/latest-news/
+- Medicare card and address updates: https://www.gnb.ca/medicare
 
 ## Contact details (appear in footer on every page)
 

@@ -14,7 +14,7 @@ changes already applied (see Change Log). Build from this.
 - Phone: 506-645-8888
 - Fax: 506-645-1094
 - Online booking portal: https://nb001.myaccession.com/booking/
-- Find a family doctor (NB Health Link registration): https://nbhealthlink.ca/pages/registration/
+- Family doctor news (NB Health Link): https://nbhealthlink.ca/pages/latest-news/
 - Footer (every page): "Harbour Health Partners | 723 Millidge Avenue, Saint John, NB E2K 2N7 | P (506) 645-8888 F (506) 645-1094"
 
 ## Navigation
@@ -78,7 +78,7 @@ Heading: "Contact Us"
 - Button: "Book Online" → https://nb001.myaccession.com/booking/
 
 **Looking for a Family Doctor?**
-- "If you do not have a family doctor, please register with NB Health Link." → https://nbhealthlink.ca/pages/registration/
+- "We are not accepting new patients directly. Since November 24, 2026, New Brunswick no longer asks residents to register with NB Health Link. The province now uses Medicare and provider records to find people without a family doctor or nurse practitioner and connect them to care. If you registered before, your original date is kept and you don't need to do anything. Please keep your Medicare card and address up to date with Service New Brunswick: at an SNB office, by calling 1-888-762-8600, or online at gnb.ca/medicare." (same text on the Home page and FAQ)
 
 **Our Physicians** (names only, no photos for now)
 - Dr. Josh Tracey
@@ -221,7 +221,7 @@ You can also call our office to ask about counselling with our social worker (li
 Research the local health-care system before visiting any other province or country so you are familiar with the options available. For non-urgent care you can also call your clinic or book an appointment online. You may wait until you can be seen by your physician, or your physician may be able to speak with you by phone.
 
 **I want a physician in your clinic. Where do I sign up?**
-We are currently not accepting new patients. New patients are added through NB Health Link. To register, visit https://nbhealthlink.ca/pages/registration/.
+We are not accepting new patients directly. Since November 24, 2026, New Brunswick no longer asks residents to register with NB Health Link. The province now uses Medicare and provider records to find people without a family doctor or nurse practitioner and connect them to care. If you registered before, your original date is kept and you don't need to do anything. Please keep your Medicare card and address up to date with Service New Brunswick: at an SNB office, by calling 1-888-762-8600, or online at gnb.ca/medicare.
 
 **Is my medical information safe?**
 Yes. Your medical history is kept in an EMR that is compliant with New Brunswick's Personal Health Information Privacy and Access Act (PHIPAA). Explain in plain language what PHIPAA means: information used only for your care or as the law permits; held securely with encryption and controlled access; only your circle of care may look at it and access is logged; not shared outside that circle without consent except where law requires; you may see your record, request a correction, and ask who accessed it.
@@ -382,3 +382,4 @@ The LPN job posting (deadline December 4, 2026) was taken down on 2026-12-16 and
 41. **Handouts added to Patient Resources:** Hypertension Canada's home blood pressure log (fillable PDF) and CHEO's constipation handout for children over 6 months. PDFs stored in `docs/`. The CHEO handout lists Ontario phone numbers, so the description points New Brunswick families to Tele-Care 811. The existing links now sit under a "Helpful links" heading.
 42. **LPN job posting taken down.** careers.html deleted, with the expandable-section (`.disclosure`) CSS only it used. https://harbourhealth.ca/careers.html now shows the 404 page.
 43. **Staying Healthy links the home blood pressure log** from the blood pressure line under Other checks.
+44. **NB Health Link registration removed** (December 23, 2026). The province ended registration on November 24, 2026. The Home, Contact and FAQ text now explains this and points to Medicare, and the quick link on every page goes to NB Health Link's news page.
