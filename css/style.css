@@ -188,12 +188,12 @@ a:hover { color: var(--teal-dark); }
 .nav .has-submenu .submenu-toggle[aria-expanded="true"] + .submenu { display: flex; }
 .nav .submenu a { font-weight: 500; }
 
-.nav-cta {
+.nav .nav-cta {
   background: var(--teal);
   color: #fff !important;
   padding: .55rem 1rem !important;
 }
-.nav-cta:hover { background: var(--teal-dark); color: #fff !important; }
+.nav .nav-cta:hover { background: var(--teal-dark); color: #fff !important; }
 
 @media (max-width: 860px) {
   .nav-toggle { display: inline-flex; }
