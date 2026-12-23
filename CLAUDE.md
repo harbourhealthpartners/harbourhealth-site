@@ -44,6 +44,8 @@ workflow and branch/PR instructions.
   health information is collected. For booking, link out to the Accession portal.
   For finding a doctor, link to NB Health Link. Never build an on-site form that
   captures health details.
+  One approved exception: the clinician sideline page (see "Concussion pages"),
+  which asks about signs and symptoms but collects, stores and sends nothing.
 - **No COVID-19 content beyond the vaccine.** The COVID-19 vaccine may be listed with
   the other vaccines (Staying Healthy page, and the Care Team page note that the
   clinic doesn't stock it). No COVID page, callout, or masking banner.
@@ -64,6 +66,27 @@ Printable PDF handouts live in `docs/` and are listed under "Handouts" on
 Patient Resources. Name the source organization in the description. A fillable
 PDF is fine: the patient fills it in on their own device or on paper and brings
 it in, so nothing is collected by the site.
+
+## Concussion pages (concussion/)
+
+- `/concussion/` is the family guide and `/concussion/fr/` is the French version. Both
+  are linked from Patient Resources. Change both languages together, and keep the
+  language link at the top of each.
+- `/concussion/sideline/` is a clinician sideline aid. **Never link to it from any page
+  of this site**, and leave it out of menus, sitemaps and `robots.txt`. Keep its
+  `noindex` tag. Its only link is on Dr. Tracey's own site. It is unlisted, not private.
+- Dr. Tracey approved the sideline page as an exception to the no-symptom-fields rule
+  (December 23, 2026), because nothing is collected: no names, typing, storage, cookies,
+  analytics or answers in URLs. Keep it that way. If the site ever adds analytics, leave
+  it off these pages.
+- Clinical content needs Dr. Tracey's approval to change. Then update the version and
+  "Sources checked" date.
+- Never say "cleared", "safe" or "no concussion"; the best result is "No suspicion
+  found". Unsure counts as yes, and unanswered never counts as no. Facial injury alone is
+  a prompt to look closer, not a reason to remove.
+- Don't rebuild SCAT6 or Child SCAT6 as a form (needs BMJ's written consent). Link to the
+  official documents; don't rehost them or use the organizations' logos.
+- `concussion/sw.js` makes the pages work offline. Bump `CACHE` when its file list changes.
 
 ## Job postings
 

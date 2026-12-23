@@ -22,6 +22,7 @@ css/style.css              All styling (colours are CSS variables at the top)
 js/main.js                 Menu behaviour only; the site works without it
 images/                    Logo, favicon, photos
 docs/                      PDF handouts linked from Patient Resources
+concussion/                Concussion guide (English, French) and an unlisted clinician page; see CLAUDE.md
 source.md                  Content spec the site was built from
 CLAUDE.md                  Instructions for Claude Code sessions on this repo
 ```

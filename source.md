@@ -239,6 +239,8 @@ Heading: "Patient Resources"
 
 Lead: "Printable handouts, and trusted health information from organizations we rely on."
 
+**Concussion guide for families** (English and French): listed first under Handouts, links to `concussion/` and `concussion/fr/`. Their wording lives in those pages. See CLAUDE.md before editing.
+
 **Handouts** (PDFs in `docs/`, open in new tab):
 - Home blood pressure log (PDF) — `docs/home-blood-pressure-log.pdf` — "From Hypertension Canada. How to choose a monitor and measure your blood pressure the right way, with a log for a week of morning and evening readings. Print it, or fill it in on a computer, and bring it to your next appointment."
 - Constipation: caring for children over 6 months of age (PDF) — `docs/constipation-in-children.pdf` — "From CHEO (Children's Hospital of Eastern Ontario). Signs of constipation, the Bristol stool chart, and a step-by-step treatment plan. Follow the plan your child's health care provider gives you. The phone numbers in this handout are for Ontario; in New Brunswick, call Tele-Care 811."
